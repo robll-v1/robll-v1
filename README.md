@@ -6,4 +6,4 @@ Hi, I'm Keyu (`robll-v1`).
 - Building **[Mission Control](https://github.com/robll-v1/mission-control)** — a local-first AI code review console driving existing coding agent CLIs.
 
 <!-- Temporary verification line for Apache Doris badge; remove after claiming -->
-[![An image of @morningman's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/robll-v1)](https://holopin.io/@robll-v1)
+[![An image of @robll-v1's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/robll-v1)](https://holopin.io/@robll-v1)
